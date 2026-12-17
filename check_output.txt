@@ -1,0 +1,5 @@
+jump defect peak rim residual 9.10843949867456e-112 1.2093166188622837e-111 0.9293134575380172 6.215551724958411e-68 2.4948983437547758e-111
+Length enclosure [1.1303070134569935312535812340208 +/- 2.90e-32]
+Finite Jacobian inverse, row sum bound [10.7263 +/- 7.18e-5]
+checked cells 5120
+PASS - all finite interval tests succeeded
