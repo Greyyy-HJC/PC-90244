@@ -7,7 +7,7 @@ $$
 1.13030701345699353125<L<1.13030701345699353126 .
 $$
 
-The equality is between infima. The argument leaves open whether any single finite packet achieves the limiting value exactly.
+The equality is between infima. The [finite-width supplement](finite-width.md) ([three-page PDF](finite-width.pdf)) addresses the question left open in [v1](https://github.com/Greyyy-HJC/PC-90244/blob/v1/proof.md). Under the same profile estimates, the minimum shift cost $W_m$ exists at every fixed width and satisfies $W_m>L$, with $W_m\downarrow L$. It also follows that $d_m>mL$ for each finite $m\ge1$.
 
 [Read the eight-page proof](PC-90244.pdf) or start with the [main argument](proof.md), [interval calculation](verification.md) and [tail estimates](tails.md). The central idea is to use a translating solution to assign weights to cumulative probability cuts. An inequality for three neighboring cuts bounds the speed of every trajectory. Merging the two tails of the infinite solution and rotating the outer pairs gives finite protocols with the required exact endpoints.
 
